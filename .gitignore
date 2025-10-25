@@ -1,0 +1,21 @@
+# Main
+.tmp
+.cache
+.env
+.vscode/settings.json
+
+
+# Virtual environments
+.env/
+venv/
+ENV/
+env.bak/
+*.sqlite3
+
+
+# Jupyter Notebooks
+.ipynb_checkpoints/
+
+# OS-specific
+.DS_Store
+Thumbs.db
